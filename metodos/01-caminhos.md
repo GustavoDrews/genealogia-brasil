@@ -13,8 +13,8 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Casamento** que não aparece | 7, 36, 113, 115, 118, 119, 132, 140, 143, 147, 151, 155, 160, 165 |
 | **Nascimento ou batismo** que não aparece | 57, 58, 111, 133, 138, 141, 153, 154, 159, 163, 166 |
 | Não sei quem são **os pais** | 10, 11, 14, 42, 45, 88, 111, 124, 125, 148, 149, 168 |
-| **Viúvo**, viúva, segundo casamento | 7, 149 |
-| **Padrinho**, testemunha, compadre, vizinho | 13, 34, 37, 43, 84, 86, 88, 121, 139, 145 |
+| **Viúvo**, viúva, segundo casamento | 7, 149, 169 |
+| **Padrinho**, testemunha, compadre, vizinho | 13, 34, 37, 43, 84, 86, 88, 121, 139, 145, 169 |
 | **Mulher** que muda de nome | 9, 44, 60, 160 |
 | Dois com **o mesmo nome** | 29, 38, 39, 59, 85, 86, 87, 110, 135 |
 | **Nome escrito errado** ou trocado | 5, 43, 54, 82, 85, 116, 133, 144, 148, 153, 161, 165 |
@@ -24,7 +24,7 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | Livro **sem índice**, fora de ordem ou com ano errado | 17, 74, 90, 119, 122, 128, 130, 143, 144, 150, 157, 163, 166 |
 | Livro **fechado** ou imagem que não abre | 46, 75, 96, 99, 101, 126, 138 |
 | Anos **sem livro** nenhum | 2, 72, 90, 130, 136 |
-| **Imigrante**, qualquer país | 95, 114, 116, 117, 137, 152, 155, 156, 158, 159, 162, 167 |
+| **Imigrante**, qualquer país | 95, 114, 116, 117, 137, 152, 155, 156, 158, 159, 162, 167, 169 |
 | Veio de **Portugal**, Açores ou Madeira | 76, 96, 97, 98, 105 |
 | Veio da **Itália** | 121, 151, 164, 168 |
 | Veio da **Espanha** | 106, 123 |
@@ -33,7 +33,7 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Cristão-novo**, Inquisição | 102, 109 |
 | **Padre** na família | 27, 73 |
 | **Jornal**, diário oficial, almanaque | 22, 23, 24, 50, 92, 100, 110, 120, 125, 127 |
-| **Terra**, inventário, escritura | 21, 25, 37, 55, 65, 136, 145 |
+| **Terra**, inventário, escritura | 21, 25, 37, 55, 65, 136, 145, 169 |
 | **Livro, tese** ou folheto sobre a família | 26, 61, 62, 64, 68, 114, 127 |
 | Nome de **rua**, homenagem | 49, 120 |
 | **Ficha da árvore coletiva**: repetida, errada, filho que falta | 3, 19, 58, 70, 77, 78, 118, 134 |
@@ -233,5 +233,7 @@ Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar esc
 167. **Hungria: carta com a árvore, guardada no papel de quem recebeu.** Muita gente mandou a árvore da família por carta a um padre ou professor. A carta fica no arquivo do destinatário, e não no do remetente. No [catálogo da biblioteca da abadia de Pannonhalma](https://corvina.monguz.hu/WebPac.phfkdb/CorvinaWeb), que tem versão em inglês, procure o nome do destinatário em *Tárgyszó* (assunto) e abra o que estiver como *Levelek* (cartas). Anote o titular e a cota, que na visão MARC estão nos campos 700 e 949, e peça a cópia à biblioteca. Exemplo inventado: Rita Curió escreveu ao professor Bento Jatobá; procure por Bento. *Engana:* o catálogo mostra que há cartas, e não o que vem dentro delas. Testado em 30/12/2026: a busca achou uma coleção de cartas; se a árvore está junto, só a biblioteca confirma.
 
 168. O casamento italiano diz que o noivo era *figlio di ignoti* ou *esposto*? Não procure os pais pelo sobrenome, que foi dado pelo hospital. Abra o maço de anexos do casamento (*Matrimoni, allegati*) e leia todos os papéis: a certidão do hospital dos expostos traz a matrícula e o dia certo do nascimento, e o pedido de proclama mostra a vila onde ele morou antes, quase sempre a da família de criação. Com a matrícula, peça a ficha ao arquivo da província. Exemplo inventado: a árvore dava 1868 para Bento Jatobá, e a certidão do hospital diz 5 de abril de 1866. Passo a passo em [imigrantes](11-imigrantes.md#itália-o-noivo-era-exposto-e-a-certidão-do-hospital-está-nos-anexos-do-casamento). Testado em 30/12/2026, num casamento de 1890 da província de Rovigo.
+
+169. O registro diz o número da colônia ou do lote, mas o sobrenome da família não está no índice dos colonos? Procurar pelo **lote**, e não pelo nome. Numa planta da linha ou do travessão, ver de quem era o lote. Levar esse nome ao índice do livro e abrir a página dele: quem tinha dois lotes pode estar uma vez só, na página de outra linha. Ler a casa toda, com "enteado" e "enteada", e a coluna de observações do lado direito. Exemplo inventado: Bento Jatobá mora na colônia 12, e não há Jatobá no índice. Na planta, o 12 é de um Curió. Na página de Curió, a mulher é viúva de um Jatobá, Bento é enteado, e a observação diz que o lote é dela e dos filhos. Engana porque enteado aparece sem sobrenome: falta outro papel, como o óbito ou o nascimento de um irmão. A planta é cópia, pode não ter data e troca letras: numa delas, o nome da mulher virou nome de homem. Testado em 31/12/2026, em Caxias do Sul, com uma planta e um livro do [arquivo histórico](../fontes/rio-grande-do-sul.md): a página trouxe a família inteira do lote.
 
 Descobriu outro? Entra aqui, com o próximo número. Ponha o número também na tabela [Achar pelo assunto](#achar-pelo-assunto).
